@@ -71,10 +71,14 @@ Currently focused on **backend development**, while developing my knowledge of *
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HamzaOtmanine&show_icons=true&hide_border=true&bg_color=0D0B10&title_color=C8A45D&icon_color=8B75A5&text_color=D0C8D8" />
+<img height="165" src="./profile/stats.svg" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaOtmanine&layout=compact&hide_border=true&bg_color=0D0B10&title_color=C8A45D&text_color=D0C8D8" />
+<img height="165" src="./profile/top-langs.svg" />
 
+</div>
+
+<div align="center">
+  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B75A5,50:30223D,100:17131C&height=100&section=footer" width="100%" />
 
 </div>
