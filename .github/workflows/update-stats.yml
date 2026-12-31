@@ -15,21 +15,21 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Generate GitHub stats
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0D0B10&title_color=C8A45D&icon_color=8B75A5&text_color=D0C8D8
+          options: "username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0D0B10&title_color=C8A45D&icon_color=8B75A5&text_color=D0C8D8"
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate top languages
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=0D0B10&title_color=C8A45D&text_color=D0C8D8
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=0D0B10&title_color=C8A45D&text_color=D0C8D8"
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
